@@ -1,0 +1,7 @@
+display_name: LuminaTale Story Weaver
+short_description: Weaves daily fragments into validated LuminaTale bedtime story packages.
+default_prompt: >-
+  Use the luminatale-story-weaver skill to transform the provided fragments,
+  age stage, duration, and sleep goal into a coherent LuminaTale story package.
+  Follow the four-stage architecture, output the required JSON structure, and
+  run the validation scripts before returning.

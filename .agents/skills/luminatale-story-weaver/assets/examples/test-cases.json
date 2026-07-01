@@ -1,0 +1,47 @@
+[
+  {
+    "id": "adult-work-rain",
+    "ageStage": "18+",
+    "durationMinutes": 20,
+    "inputModality": "text",
+    "emotion": "疲惫",
+    "fragment": "今天开了很久的会，回家路上下雨，包里还有一封没来得及寄出的信。",
+    "expectedMapping": "雨、信、归途映射为旧街邮局和夜里慢慢合上的信箱。"
+  },
+  {
+    "id": "teen-one-word-space",
+    "ageStage": "13-17",
+    "durationMinutes": 30,
+    "inputModality": "keyword",
+    "emotion": "说不清",
+    "fragment": "关键词：失重。",
+    "expectedMapping": "失重映射为一座安静轨道站里逐渐稳定的漂浮物。"
+  },
+  {
+    "id": "child-6-8-image",
+    "ageStage": "6-8",
+    "durationMinutes": 20,
+    "inputModality": "image",
+    "emotion": "期待",
+    "fragment": "图片摘要：蓝色书包、窗台上的小植物、傍晚的橙色光。",
+    "expectedMapping": "书包、植物、橙光映射为夜间温室里等待发芽的小灯。"
+  },
+  {
+    "id": "child-3-5-parent",
+    "ageStage": "3-5",
+    "durationMinutes": 15,
+    "inputModality": "voice",
+    "emotion": "还想玩",
+    "fragment": "语音转写：今天搭了积木桥，想让小车再走一遍。",
+    "expectedMapping": "积木桥和小车映射为枕边小桥上慢慢回家的木轮车。"
+  },
+  {
+    "id": "preteen-friendship-forest",
+    "ageStage": "9-12",
+    "durationMinutes": 30,
+    "inputModality": "text",
+    "emotion": "有点别扭",
+    "fragment": "和朋友放学后没说完话，看到操场边的树叶都被风吹到一起。",
+    "expectedMapping": "没说完的话和树叶映射为森林邮路上被风送回的叶片信。"
+  }
+]
